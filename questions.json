@@ -1,0 +1,121 @@
+{
+  "heading": "Word Usage and Nuance",
+  "topics": [
+    {
+      "heading": "Word Usage and Nuance",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Which of the following describes the function of nuance in language, as explained in the preceding text?",
+    "options": [
+      "It refers to the literal, dictionary meaning of a word, regardless of context.",
+      "It helps writers select words that maintain consistency in grammatical tense.",
+      "It encompasses the subtle differences in meaning, feeling, or intensity between words that are otherwise similar.",
+      "It is primarily concerned with the evolution of a word's spelling and pronunciation over centuries."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following is the most <b><u>intense</u></b>?",
+    "options": [
+      "Error",
+      "Mistake",
+      "Catastrophe",
+      "Fault"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "If a writer <b>chooses the word stroll</b> instead of <b>trudge</b>, they are primarily selecting a word that:",
+    "options": [
+      "Is less formal and more appropriate for conversational dialogue.",
+      "Has a different denotation, as a stroll is always done indoors.",
+      "Adheres to a specific nuance, conveying a tone of ease and leisure rather than heavy effort.",
+      "Is historically older, lending an archaic tone to the writing."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "The word connotation is essential for understanding nuance because it refers to:",
+    "options": [
+      "The grammatical role of a word within a sentence structure.",
+      "The feelings or associations attached to a word, separate from its literal meaning.",
+      "The number of syllables and the complexity of the word's pronunciation.",
+      "The frequency of a word's usage in formal academic writing."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Which statement correctly applies the concept of <b>how a word's nuance changes over time?</b>",
+    "options": [
+      "When the denotation of a word shifts, its connotation must remain unchanged to maintain grammatical consistency.",
+      "A word that once carried a strong negative intensity might become neutral or even positive in modern usage.",
+      "Changes in nuance only affect the denotation, never the connotation, of a word.",
+      "The historical meaning of a word is always the most appropriate one to use in contemporary writing."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "What is the best description of the word <b><u><i>damaged</i></u></b> compared to its synonyms in the sentence?<br><b>The ancient manuscript, though largely intact, was slightly <u>damaged</u> by the water. The curator worried that the minor <u>blemishes</u> would nonetheless lead to the pages being <u>destroyed</u>.</b>",
+    "options": [
+      "It has a higher intensity than blemishes but lower intensity than destroyed, representing a serious but manageable issue.",
+      "It has a higher intensity than both intact and destroyed, suggesting a permanent, catastrophic loss.",
+      "It has the same neutral intensity as blemishes, as both refer to a minor physical mark.",
+      "It is an old-fashioned word, making it too archaic for a modern description of a manuscript."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "A word's denotation refers to:",
+    "options": [
+      "The subjective feelings or associations attached to the word.",
+      "Its evolution in meaning and usage over time.",
+      "The level of emotional weight or intensity it carries.",
+      "The literal, dictionary definition or meaning of a word."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "<u>Distinction in nuance applies to synonyms</u>.<br> Which statement best explains why synonyms are not perfectly interchangeable despite their similar denotation?",
+    "options": [
+      "Synonyms belong to different parts of speech, making their substitution grammatically incorrect.",
+      "Synonyms typically have different spellings and etymological origins, which can be confusing.",
+      "Each synonym carries a distinct connotation and intensity that affects the overall tone and meaning of the text.",
+      "Interchangeability is only restricted by the historical period in which the text was written."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Arrange the following words, which all relate to the concept of truthfulness, in order of intensity from highest (most positive) to lowest (most neutral):<ul style='text-align:start'><li>Accurate</li><li> Honest</li><li> Genuine</li><li> Infallible</li></ul>",
+    "options": [
+      "Infallible, Genuine, Honest, Accurate",
+      "Genuine, Infallible, Honest, Accurate",
+      "Honest, Genuine, Infallible, Accurate",
+      "Accurate, Honest, Genuine, Infallible"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the connotation of the word, <b><u><i>persuasive</i></u></b>, as it is generally used in a professional context.<br><b>The CEO's <u>persuasive</u> arguments managed to sway the board members, though his opponents later claimed his tactics were merely manipulative and coercive.</b>",
+    "options": [
+      "Neutral: Suggests a simple act of presenting facts.",
+      "Negative: Implies deception or unethical influence.",
+      "Positive: Suggests skill, credibility, and effective communication.",
+      "Negative: Carries a weight of deep, serious moral fault."
+    ],
+    "answer": 2
+  }
+]
+
+    }
+  ]
+}
